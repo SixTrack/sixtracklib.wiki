@@ -14,6 +14,6 @@ Results:
 
 Results:
 
-### Impact of adding beam-beam kernel or other heavy kernels
+### Impact of adding beam-beam kernel or other large kernels
 
 To do:
