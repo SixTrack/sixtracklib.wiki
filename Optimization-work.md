@@ -1,24 +1,11 @@
-### Remove turnbyturn and elembyelem if statements
+Optimization attemps:
 
-Results:
-
-### Using local memory for particle data
-
-Results:
-
-### Reducing attribute from particle structure
-
-Results:
-
-### One kernel invocation per turn
-
-Results:
-
-### Impact of adding beam-beam kernel or other large kernels
-
-To do:
-
-### Use of vector data type double2, double16, etc:
+* [[Turnbyturn and elembyelem options]]
+* [[Local memory for particle data]]
+* [[Reducing attributes from particle structure]]
+* [[One kernel per turn overhead]]
+* [[Impact of beam-beam kernel]]
+* [[ Use of vector data type double2, double16 ]]
 
 It looks like P100 cards and XEON CU shows peak FP64 performance only on double2 data types (as computed by  https://github.com/krrishnarraj/clpeak):
 
