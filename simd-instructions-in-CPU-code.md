@@ -1,0 +1,1 @@
+very that CPU code vectorize the tracking function as much as possible
