@@ -1,0 +1,1 @@
+Write an allocator of the structures and run a simulation to replace the Python/opencl wrapper.
