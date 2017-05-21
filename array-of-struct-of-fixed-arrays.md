@@ -42,3 +42,7 @@ It looks like P100 cards and XEON CU shows peak FP64 performance only on double2
       double4  : 1053.28
       double8  : 1039.24
       double16 : 1021.07
+
+
+
+### verify that CPU code vectorize the tracking function as much as possible
