@@ -1,0 +1,1 @@
+reduce and evaluate impact of running one kernel per turn
