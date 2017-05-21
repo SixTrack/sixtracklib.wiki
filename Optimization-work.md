@@ -52,3 +52,31 @@ It looks like P100 cards and XEON CU shows peak FP64 performance only on double2
       double4  : 1053.28
       double8  : 1039.24
       double16 : 1021.07
+
+## cuda-pycuda implementation
+
+add cuda block similar to opencl block in C  and pytho
+
+## struct of array and use of thread
+rewrite array of structure as array of structured of fixed size array e.g.
+```c
+#define PSIZE 64
+struct Particle {
+double x[PSIZE];
+double px[PSIZE];
+...
+```
+and use work-group and work-items to dispatch the work.
+
+## verify simd instruction in CPU code
+very that CPU code vectorize the tracking function as much as possible
+
+## write self-contained C wrapper to replace Python/pyopencl wrapper
+Write an allocator of the structure and run a simulation
+
+## check aligned memory
+Allocate aligned memory and use `openmp simd aligned...` to see if vectorized code is faster   
+
+
+
+
