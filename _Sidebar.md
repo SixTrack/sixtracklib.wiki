@@ -1,3 +1,3 @@
 [[Home]]
 
-[[Optimization work]]
+[[Optimizations]]
