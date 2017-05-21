@@ -45,4 +45,6 @@ It looks like P100 cards and XEON CU shows peak FP64 performance only on double2
 
 
 
-### verify that CPU code vectorize the tracking function as much as possible
+### verify that CPU code vectorize the tracking functions
+
+check also impact of allocated aligned memory and use `openmp simd aligned...` to see if vectorized code is faster   
