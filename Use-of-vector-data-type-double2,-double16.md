@@ -1,5 +1,3 @@
-# Use of vector data type double2, double16
-
 It looks like P100 cards and XEON CU shows peak FP64 performance only on double2 data types (as computed by  https://github.com/krrishnarraj/clpeak):
 
 
