@@ -165,5 +165,33 @@ npointers
 pointer offsets [npointers]
 <data>
 ```
+```
+       switch (typeid) {
+           case DriftID:
+                Drift_track(particles, partid,
+                            Drift_get_length(data,elemid)        );
+           break;
+           case MultipoleID:
+                Multipole_track(p,
+                               Multipole_get_order(data,elemid),
+                               Multipole_get_l(data,elemid),
+                               Multipole_get_hxl(data,elemid),
+                               Multipole_get_hyl(data,elemid),
+                               Multipole_get_bal(data,elemid)    );
+           break;
+           case CavityID:
+                Cavity_track(p,
+                               Cavity_get_volt(data,elemid),
+                               Cavity_get_freq(data,elemid),
+                               Cavity_get_lag(data,elemid)       );
+           break;
+           case AlignID:
+                Align_track(p,
+                               Align_get_cz(data,elemid),
+                               Align_get_sz(data,elemid),
+                               Align_get_dx(data,elemid),
+                               Align_get_dy(data,elemid)    );
+           break;
+```
 
 
